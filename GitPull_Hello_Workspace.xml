@@ -1,0 +1,62 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<OneStreamXF version="9.2.0.18001">
+    <applicationWorkspacesRoot>
+        <workspaces>
+            <workspace name="GitPull_Hello" description="Harmless test workspace delivered through GitHub" notes="" accessGroup="Everyone" maintenanceGroup="Everyone" isShareableWorkspace="true" sharedWorkspaceNames="" companyName="" versionNum="" author="" namespacePrefix="" importsNamespace1="" importsNamespace2="" importsNamespace3="" importsNamespace4="" importsNamespace5="" importsNamespace6="" importsNamespace7="" importsNamespace8="" wsAssemblyService="" text1="" text2="" text3="" text4="" text5="" text6="" text7="" text8="">
+                <WorkspaceDefinition>
+                    <SubstitutionVariableItems />
+                </WorkspaceDefinition>
+                <maintenanceUnits>
+                    <maintenanceUnit name="GitPull_Hello" description="Harmless test workspace delivered through GitHub" uiPlatformType="WpfOrSilverlight" accessGroup="Everyone" maintenanceGroup="Everyone" wsAssemblyService="">
+                        <fileResources />
+                        <stringResources />
+                        <parameters>
+
+                        </parameters>
+                        <adapters>
+
+                        </adapters>
+                        <components>
+                            <component name="lbl_hello" description="" xfText="Hello from GitHub, delivered by Claude" toolTip="" componentType="Label" templateParameterValues="" brText1="" brText2="">
+                                <displayFormat>HorizontalAlignment = Center, LabelBold = True, LabelFontFamily = [OneStream Sans], LabelFontSize = 22, LabelTextColor = #FF0F172A, VerticalAlignment = Center</displayFormat>
+                                <componentDefinition />
+                                <adapterMembers />
+                            </component>
+                        </components>
+                        <dashboardGroups>
+                            <dashboardGroup name="GitPull_Hello" description="Harmless test workspace delivered through GitHub" accessGroup="Everyone">
+                                <dashboards>
+                                    <dashboard name="GitPull_Hello_Main" description="GitPull Hello" pageCaption="GitPull Hello" dashboardType="Unknown" layoutType="Grid" isInitiallyVisible="true" loadDashboardTaskType="NoTask">
+                                        <DashboardDefinition>
+                                            <ShowTitle>true</ShowTitle>
+                                            <Notes />
+                                            <DynamicDashboardDefinition>
+                                                <ComponentTemplateRepeatItems />
+                                            </DynamicDashboardDefinition>
+                                            <CustomControlDbrdDefinition RequiredInputParameters="" />
+                                            <GridLayoutDefinition>
+                                                <ColumnDefinitions>
+                                                    <ColumnDefinition ColumnType="Component" Width="*" />
+                                                </ColumnDefinitions>
+                                                <RowDefinitions>
+                                                    <RowDefinition RowType="Component" Height="*" />
+                                                </RowDefinitions>
+                                            </GridLayoutDefinition>
+                                            <ScrollPosition>Default</ScrollPosition>
+                                        </DashboardDefinition>
+                                        <componentMembers>
+                                            <componentMember name="lbl_hello" left="" top="" width="" height="" dockPosition="Left" />
+                                        </componentMembers>
+                                    </dashboard>
+                                </dashboards>
+                            </dashboardGroup>
+                        </dashboardGroups>
+                        <workspaceAssemblies />
+                        <cubeViewGroups />
+                        <dataManagementGroups />
+                    </maintenanceUnit>
+                </maintenanceUnits>
+            </workspace>
+        </workspaces>
+    </applicationWorkspacesRoot>
+</OneStreamXF>
